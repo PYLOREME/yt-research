@@ -32,6 +32,11 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.local.example
+
+# user-specific research inputs/outputs (do not commit personal URL lists or generated content)
+/urls.txt
+/research.md
 
 # vercel
 .vercel
